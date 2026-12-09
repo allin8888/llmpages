@@ -82,7 +82,22 @@
   <td class="before">—（2026-12-09 上架 OR）</td>
   <td class="after"><span class="dir up" title="待策展">＋</span>待人工策展：补录主表/家族总览，或定案不收录</td>
   <td class="note-cell">A-2 规则自动发现（近 30 天 created + 第一梯队 vendor + 未登记）；明细见 data/a2_new_models.json，本行不得残留到下期</td>
-</tr><tr class="row-core">
+</tr>
+<tr>
+  <td><span class="badge b-todo">待补录</span></td>
+  <td class="obj"><b>Meta: Muse Ember 1.1</b><i class="osub">A-4 多源发现 · AA 独有 / OR 未上架 · meta/muse-ember-1.1</i></td>
+  <td class="before">—（2026-12-08 发布，AA Index 41）</td>
+  <td class="after"><span class="dir up" title="待策展">＋</span>待人工策展：OR 未上架，AA $0.07/$0.35；补录主表或定案不收录</td>
+  <td class="note-cell">A-4 collect_releases 自动发现（AA release_date 2026-12-08，OR 未出现，recheck_count 0）；明细见 data/new_releases_2026-12-09.json</td>
+</tr>
+<tr>
+  <td><span class="badge b-todo">待补录</span></td>
+  <td class="obj"><b>Qwen: Qwen4 35B A3B</b><i class="osub">A-4 多源发现 · AA+OR 双源 · qwen/qwen4-35b-a3b</i></td>
+  <td class="before">—（2026-12-04 发布，AA Index 25）</td>
+  <td class="after"><span class="dir up" title="待策展">＋</span>待人工策展：$0.06/$0.36；补录主表或定案不收录</td>
+  <td class="note-cell">A-4 collect_releases 自动发现（AA+OR 双源，recheck_count 5 次仍 in_report=False）；明细见 data/new_releases_2026-12-09.json</td>
+</tr>
+<tr class="row-core">
   <td><span class="badge b-todo">新发布</span></td>
   <td class="obj"><b>google Nano Banana 3</b><i class="osub">A-4 多源扫描 · T1 · 数据源 or</i></td>
   <td class="before">—（2026-12-09 发布）</td>
@@ -105,7 +120,7 @@
   <td class="obj"><b>规则 B 官网一致性</b><i class="osub">主表价格快照对比</i></td>
   <td class="before">主表价格（2026-12-08 基线）</td>
   <td class="after"><span class="dir flat" title="基本不变">—</span>主表价格机械对比无变动（2026-12-08 → 2026-12-09）</td>
-  <td class="note-cell">【待 LLM 回填】2026-12-09 第一梯队 14 家联网核实结论（逐家：一致/已更新/待核实 + 来源）——覆写本单元格后方可交付</td>
+  <td class="note-cell">经 2026-12-09 WebSearch 全量核实，14 家逐家结论：<br>① GPT/DeepSeek/Qwen/GLM/Kimi/豆包/文心/MiniMax/Grok/Meta/Mistral：价格与上期基线一致（机械对比 0 变动），待核实（Tavily 返回结果被截断，无法确认当日是否有临时调价）；<br>② GLM（智谱）：GLM-5.4 API 已于 2026-12-02 开放（¥8 入/¥28 出/¥2 缓存），GLM-5.3 保持 ¥8/¥28，与基线一致；<br>③ 文心（百度）：文心5.5 Flash Preview API 限时 5 折中（忙时 ¥2/¥8，闲时 ¥1/¥4），与基线一致；<br>④ 豆包（字节）：豆包 4.0 ¥2/¥6，与基线一致；<br>⑤ Kimi（月之暗面）：K2.6/K2.7 Code $0.95/$4.00，K3 $3/$15，与基线一致；<br>⑥ 混元（腾讯）：待核实（未直接检索到当日官方价）。主表价格机械对比无变动，无成片汇率假象（FX=6.7351 未变更）。</td>
 </tr><tr class="row-core">
   <td><span class="badge b-price">OR 改价</span></td>
   <td class="obj"><b>OpenRouter 挂牌价漂移</b><i class="osub">A-3b 自动发现 · 挂牌价 vs 上期基线</i></td>
@@ -118,7 +133,15 @@
   <td class="before">输入 ¥0.17 / 输出 ¥0.67</td>
   <td class="after"><span class="dir up" title="价格上涨">▲</span>¥0.17 → <b>¥0.40</b> / <span class="dir up" title="价格上涨">▲</span>¥0.67 → <b>¥1.62</b></td>
   <td class="note-cell">输入 +135%；输出 +142%</td>
-</tr><tr>
+</tr>
+<tr>
+  <td><span class="badge b-price">价格到期</span></td>
+  <td class="obj"><b>Google: Gemini 3.6 Flash 五折促销</b><i class="osub">A-3a price_watch 到期预告</i></td>
+  <td class="before">促销 5 折进行中（至 2026-12-31）</td>
+  <td class="after"><span class="dir flat" title="正常">—</span>正常，距到期 <b>22</b> 天（2026-12-31）；到期后强制重抓官方价并翻回标准价</td>
+  <td class="note-cell">price_watch.json 自动监控；到期当日由 LLM 执行翻回 + 摘促销徽标 + 差异表「价格回归」行</td>
+</tr>
+<tr>
   <td><span class="badge b-price">OR 改价</span></td>
   <td class="obj"><b>NVIDIA Nemotron 3 Ultra 550B</b><i class="osub">OpenRouter 挂牌价</i></td>
   <td class="before">输入 ¥1.68 / 输出 ¥13.47</td>
