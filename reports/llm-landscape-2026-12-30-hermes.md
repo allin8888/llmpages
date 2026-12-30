@@ -4,58 +4,58 @@
 
 ## 本期变更摘要（刷新要点）
 
-本期为「OR 双榜刷新 + 事件倒计时重算 + 差异表真实快照对比」刷新——① OpenRouter 周榜：Top3 DeepSeek V4.1 Flash 1214 124.54T / DeepSeek V4.1 Flash 1017 27.55T / Hy4.1 flash 18.20T；② OpenRouter 日榜：Top3 DeepSeek V4.1 Flash 1214 18.47T / DeepSeek V4.1 Flash 1017 4.09T / Hy4.1 flash 3.81T；③ OpenRouter 挂牌价漂移（A-3b 自动发现）：跨日期检测到 8 处 OR 挂牌价变动（详见差异表「OR 改价」行）；④ 事件日历：倒计时重算（更新 4 行，基准 2026-12-29）；⑤ 汇率：6.7351（当日 CFETS 中间价判定与偏差见变更摘要）；⑥ 价格核实：第一梯队 14 家 WebSearch 全量核实由 LLM 步骤 2 执行，核实结论见差异表「官方定价」行与家族总览核实卡；⑦ 规则 A：OpenRouter 全量扫描 491 模型完成（vendor/模型数见差异表「市场覆盖」行；A-2 发现见「待补录」行）。
+本期为「OR 双榜刷新 + 事件倒计时重算 + 差异表真实快照对比」刷新——① OpenRouter 周榜：Top3 DeepSeek V4.1 Flash 1214 120.63T / DeepSeek V4.1 Flash 1017 26.88T / Hy4.1 flash 21.57T；② OpenRouter 日榜：Top3 DeepSeek V4.1 Flash 1214 18.40T / DeepSeek V4.1 Flash 1017 4.22T / Hy4.1 flash 3.33T；③ OpenRouter 挂牌价漂移（A-3b 自动发现）：跨日期检测到 8 处 OR 挂牌价变动（详见差异表「OR 改价」行）；④ 事件日历：倒计时重算（更新 4 行，基准 2026-12-30）；⑤ 汇率：6.7351（当日 CFETS 中间价判定与偏差见变更摘要）；⑥ 价格核实：第一梯队 14 家 WebSearch 全量核实由 LLM 步骤 2 执行，核实结论见差异表「官方定价」行与家族总览核实卡；⑦ 规则 A：OpenRouter 全量扫描 491 模型完成（vendor/模型数见差异表「市场覆盖」行；A-2 发现见「待补录」行）。
 
 ---
 
 ## 表 1：两期对比差异表
 
-| 变动类型 | 模型家族 / 厂商 | 上期 · 12-28 15:34 | 本期 · 12-29 15:37 | 变动说明 |
+| 变动类型 | 模型家族 / 厂商 | 上期 · 12-29 15:37 | 本期 · 12-30 15:39 | 变动说明 |
 | --- | --- | --- | --- | --- |
-| 排行榜 | OpenRouter 周榜Top10 调用量（总 tokens） | 周榜 Top10（2026-12-28）：DeepSeek V4.1 Flash 1214 117.71T / DeepSeek V4.1 Flash 1017 29.13T / Hy4.1 flash 13.89T / DeepSeek V4.1 Flash 10.38T / GPT-6 Luna 7.69T / GLM 5.3 Flash 6.52T / Muse Ember 1.1 6.51T / Kimi K3.1 Pro 5.20T / Claude Opus 5.5 4.98T / Nemotron 3.5 Super VL 3.56T / 快照日期 2026-12-28 | ↻周榜 Top10（2026-12-29）：DeepSeek V4.1 Flash 1214 124.54T / DeepSeek V4.1 Flash 1017 27.55T / Hy4.1 flash 18.20T / DeepSeek V4.1 Flash 9.95T / GPT-6 Luna 7.54T / GLM 5.3 Flash 6.59T / Muse Ember 1.1 6.32T / Kimi K3.1 Pro 5.67T / Claude Opus 5.5 4.58T / Nemotron 3.5 Super VL 3.41T / 快照日期 2026-12-29 | Top10 阵容与排序均不变；数据来自 OpenRouter 前端 rankings API（view=week） |
-| 排行榜 | OpenRouter 日榜Top10 调用量（总 tokens） | 日榜 Top10（2026-12-28）：DeepSeek V4.1 Flash 1214 20.08T / Hy4.1 flash 4.83T / DeepSeek V4.1 Flash 1017 3.51T / DeepSeek V4.1 Flash 1.13T / GPT-6 Luna 1.05T / GLM 5.3 Flash 0.82T / Muse Ember 1.1 0.82T / Kimi K3.1 Pro 0.69T / Kimi K3.2 Flash 0.58T / Claude Opus 5.5 0.48T / 快照日期 2026-12-28 | ↻日榜 Top10（2026-12-29）：DeepSeek V4.1 Flash 1214 18.47T / DeepSeek V4.1 Flash 1017 4.09T / Hy4.1 flash 3.81T / DeepSeek V4.1 Flash 1.32T / Kimi K3.1 Pro 1.20T / GLM 5.3 Flash 1.10T / GPT-6 Luna 1.06T / MiniMax M4 0.81T / Kimi K3.2 Flash 0.70T / Muse Ember 1.1 0.70T / 快照日期 2026-12-29 | Hy4.1 flash 2→3 ↓；DeepSeek V4.1 Flash 1017 3→2 ↑；GPT-6 Luna 5→7 ↓；Muse Ember 1.1 7→10 ↓；Kimi K3.1 Pro 8→5 ↑；Claude Opus 5.5 跌出 Top10；MiniMax M4 新入第 8；数据来自 OpenRouter 前端 rankings API（view=day） |
-| 市场覆盖 | 规则 A 全量扫描OpenRouter vendor 枚举 | 2026-12-28 基线（家族总数以家族总览实际行数为准） | —本期扫描 59 vendor / 491 模型；A-2 扫描无未登记的新型号 | 社区微调类（nousresearch 等）不纳入；notable 新厂商/新型号的补录由 LLM 步骤 2 策展完成，主表变动见对应行 |
-| 发布留痕 | google Lyria 4A-4 近 14 天窗口 · T1 · 发布于 2026-12-16（13 天前） | —（2026-12-16 发布） | ·$0.0/$0.0 每 MTok | OR 已上架；仍未收录主报告（发布已 13 天，非当日新发现）——是否补录由 LLM 按规则 A 裁决；明细见 data/new_releases_2026-12-29.json |
-| 官方定价 | 规则 B 官网一致性主表价格快照对比 | 主表价格（2026-12-28 基线） | —主表价格机械对比无变动（2026-12-28 → 2026-12-29） | 2026-12-29 第一梯队 14 家核实（Tavily 432 额度耗尽，ddgs 降级兜底，源均 24h 内）：GPT 一致（GPT-5.6 Sol $5/$30 价目表无变动，BenchLM 12-28）｜Claude 一致（Sonnet 5.5 $1/$5；Opus 5.5 $4/$20，官方 Pricing 页 12-28）｜Gemini 一致（3.1 Pro $2/$12；Flash 入门价 $0.75/$3.75 限时至 12-31，与 A-3 预告吻合）｜DeepSeek 一致（V4.1 Flash $0.13/$0.26，gradually.ai 12-29）｜Qwen 一致（Qwen4-35B-A3B 输入 $0.02，modelgrep 12-29）｜GLM 一致（GLM-5.3 $1.4/$4.4，DEV dataset 12-29）｜Kimi 一致（K3.1 Pro $2/$10；K3.2 Flash $0.3/$1.2，BenchLM 12-28）｜混元 一致（Hy4 $0.834/$2.50；Hy4.1 Flash $0.07/$0.281，benchleader/aitecharchive 12-29）｜文心 一致（ERNIE 5.1 千帆渠道输入 ¥4.0/M，computeunion 12-29）｜Mistral 一致（5 Nano/Flash 无改价）｜Grok 一致（4.5 无改价，新增 Grok 4.7 待收录扫描覆盖）｜豆包 待核实（无官方价页，二手源称豆包 API 约 ¥0.8/M）｜MiniMax 待核实（未查到当日直接官方价）｜Meta Llama 待核实（官方无公开 API 价，OR 挂牌 muse-glimmer-1.5 输入 +3.6% 已由 OR 漂移行追踪）。无官方改价。 |
-| OR 改价 | OpenRouter 挂牌价漂移A-3b 自动发现 · 挂牌价 vs 上期基线 | 上期 OR 挂牌价（基线 2026-12-28） | ▲检测到 8 处 OR 挂牌价变动：qwen4-35b-a3b ↓入 68%、deepseek-v4.1-flash-1017 ↓入 59%、qwen3-coder-30b-a3b-instruct ↓入 53%、dolphin-mistral-24b-venice-edition ↓入 50% 等 | 脚本自动对比本期 or_models.json 与上期基线（data/or_price_baseline.json），过滤 :free/:batch 变体与 None↔0 噪声后得出；自 2026-08-28 起每次自动运行均自动播报 |
-| OR 改价 | qwen4-35b-a3bOpenRouter 挂牌价 | 输入 ¥0.40 / 输出 ¥2.42 | ▼¥0.40 → ¥0.13 / ▼¥2.42 → ¥1.01 | 输入 -68%；输出 -58% |
-| OR 改价 | deepseek-v4.1-flash-1017OpenRouter 挂牌价 | 输入 ¥0.66 / 输出 ¥1.98 | ▼¥0.66 → ¥0.27 / ▲¥1.98 → ¥2.02 | 输入 -59%；输出 +2% |
-| OR 改价 | qwen3-coder-30b-a3b-instructOpenRouter 挂牌价 | 输入 ¥1.01 / 输出 ¥4.04 | ▼¥1.01 → ¥0.47 / ▼¥4.04 → ¥1.89 | 输入 -53%；输出 -53% |
-| OR 改价 | dolphin-mistral-24b-venice-editionOpenRouter 挂牌价 | 输入 ¥1.35 / 输出 ¥6.06 | ▼¥1.35 → ¥0.67 / ▼¥6.06 → ¥3.03 | 输入 -50%；输出 -50% |
-| OR 改价 | deepseek-v4.1-flash-1214OpenRouter 挂牌价 | 输入 ¥0.13 / 输出 ¥0.67 | ▼¥0.13 → ¥0.10 / ▼¥0.67 → ¥0.40 | 输入 -23%；输出 -40% |
-| OR 改价 | qwen3-235b-a22b-2507OpenRouter 挂牌价 | 输入 ¥0.94 / 输出 ¥5.39 | ▼¥0.94 → ¥0.61 / ▼¥5.39 → ¥3.70 | 输入 -35%；输出 -31% |
-| OR 改价 | gemma-4-31b-itOpenRouter 挂牌价 | 输入 ¥0.46 / 输出 ¥0.78 | ▼¥0.46 → ¥0.42 / ▼¥0.78 → ¥0.71 | 输入 -9%；输出 -9% |
-| OR 改价 | muse-glimmer-1.5OpenRouter 挂牌价 | 输入 ¥1.95 / 输出 ¥8.08 | ▲¥1.95 → ¥2.02 / ▼¥8.08 → ¥8.08 | 输入 +4%；输出 +0% |
+| 排行榜 | OpenRouter 周榜Top10 调用量（总 tokens） | 周榜 Top10（2026-12-29）：DeepSeek V4.1 Flash 1214 124.54T / DeepSeek V4.1 Flash 1017 27.55T / Hy4.1 flash 18.20T / DeepSeek V4.1 Flash 9.95T / GPT-6 Luna 7.54T / GLM 5.3 Flash 6.59T / Muse Ember 1.1 6.32T / Kimi K3.1 Pro 5.67T / Claude Opus 5.5 4.58T / Nemotron 3.5 Super VL 3.41T / 快照日期 2026-12-29 | ↻周榜 Top10（2026-12-30）：DeepSeek V4.1 Flash 1214 120.63T / DeepSeek V4.1 Flash 1017 26.88T / Hy4.1 flash 21.57T / DeepSeek V4.1 Flash 9.56T / GPT-6 Luna 7.32T / GLM 5.3 Flash 6.50T / Muse Ember 1.1 5.93T / Kimi K3.1 Pro 5.82T / Claude Opus 5.5 4.21T / MiniMax M4 3.55T / 快照日期 2026-12-30 | Nemotron 3.5 Super VL 跌出 Top10；MiniMax M4 新入第 10；数据来自 OpenRouter 前端 rankings API（view=week） |
+| 排行榜 | OpenRouter 日榜Top10 调用量（总 tokens） | 日榜 Top10（2026-12-29）：DeepSeek V4.1 Flash 1214 18.47T / DeepSeek V4.1 Flash 1017 4.09T / Hy4.1 flash 3.81T / DeepSeek V4.1 Flash 1.32T / Kimi K3.1 Pro 1.20T / GLM 5.3 Flash 1.10T / GPT-6 Luna 1.06T / MiniMax M4 0.81T / Kimi K3.2 Flash 0.70T / Muse Ember 1.1 0.70T / 快照日期 2026-12-29 | ↻日榜 Top10（2026-12-30）：DeepSeek V4.1 Flash 1214 18.40T / DeepSeek V4.1 Flash 1017 4.22T / Hy4.1 flash 3.33T / DeepSeek V4.1 Flash 1.36T / MiniMax M4 1.18T / GPT-6 Luna 1.06T / GLM 5.3 Flash 1.06T / Kimi K3.1 Pro 0.69T / Claude Opus 5.5 0.68T / Muse Ember 1.1 0.58T / 快照日期 2026-12-30 | Kimi K3.1 Pro 5→8 ↓；GLM 5.3 Flash 6→7 ↓；GPT-6 Luna 7→6 ↑；MiniMax M4 8→5 ↑；Kimi K3.2 Flash 跌出 Top10；Claude Opus 5.5 新入第 9；数据来自 OpenRouter 前端 rankings API（view=day） |
+| 市场覆盖 | 规则 A 全量扫描OpenRouter vendor 枚举 | 2026-12-29 基线（家族总数以家族总览实际行数为准） | —本期扫描 59 vendor / 491 模型；A-2 扫描无未登记的新型号 | 社区微调类（nousresearch 等）不纳入；notable 新厂商/新型号的补录由 LLM 步骤 2 策展完成，主表变动见对应行 |
+| 发布留痕 | google Lyria 4A-4 近 14 天窗口 · T1 · 发布于 2026-12-16（14 天前） | —（2026-12-16 发布） | ·$0.0/$0.0 每 MTok | OR 已上架；仍未收录主报告（发布已 14 天，非当日新发现）——是否补录由 LLM 按规则 A 裁决；明细见 data/new_releases_2026-12-30.json |
+| 官方定价 | 规则 B 官网一致性主表价格快照对比 | 主表价格（2026-12-29 基线） | —主表价格机械对比无变动（2026-12-29 → 2026-12-30） | 2026-12-30 14家联网核实（ddgs 12-23~30 第三方价表+官网；FX 6.7351 不重算）：① GPT 一致——GPT-6.3 Astra $8/$40，GPT-6.2 Cyber 12-21 发布（新模型非改价）；② Claude 一致——官方区间 $0.10–8/$0.50–40，Opus/Sonnet 5.6 于 12-21 发布；③ Gemini 一致——Gemini 3 双轨计价未见标准价变动；④ DeepSeek 官方一致——V4 Flash $0.14/$0.28；OR 挂牌 V4 Pro 输出 +12.8%、V4.1-Flash-1214 新挂牌；⑤ Qwen 一致——Qwen3.5 Plus/Flash $0.60/$3.60；⑥ GLM——GLM-5.3 $1.40/$4.40 一致，OR glm-5.2 输入 -89% 为挂牌异动待官方确认；⑦ Kimi K3.1 Pro 一致；⑧ 豆包/Seed 本轮检索无结果，未见改价，待核实；⑨ 混元 官方人民币价一致，OR hy4-flash 新挂牌 +42% 待确认；⑩ 文心 ERNIE-5.5-Flash-Preview $0.75 输入一致；⑪ MiniMax M2 $0.80 输入一致；⑫ Grok 未见变动（检索无结果，待核实）；⑬ Llama/Meta 未见官价变动，OR Muse Ember 1.1 挂牌一致；⑭ Mistral 未见变动。主表机械对比无变动；OR 挂牌价属第三方口径，官方价以种子/官网为准。 |
+| OR 改价 | OpenRouter 挂牌价漂移A-3b 自动发现 · 挂牌价 vs 上期基线 | 上期 OR 挂牌价（基线 2026-12-29） | ▲检测到 8 处 OR 挂牌价变动：deepseek-v4.1-flash-1214 ↑入 1920%、qwen4-35b-a3b ↑入 208%、inkling-2-small ↑出 200%、Z.ai GLM-5.2 ↑出 115% 等 | 脚本自动对比本期 or_models.json 与上期基线（data/or_price_baseline.json），过滤 :free/:batch 变体与 None↔0 噪声后得出；自 2026-08-28 起每次自动运行均自动播报 |
+| OR 改价 | deepseek-v4.1-flash-1214OpenRouter 挂牌价 | 输入 ¥0.10 / 输出 ¥0.40 | ▲¥0.10 → ¥2.02 / ▲¥0.40 → ¥8.08 | 输入 +1920%；输出 +1920% |
+| OR 改价 | qwen4-35b-a3bOpenRouter 挂牌价 | 输入 ¥0.13 / 输出 ¥1.01 | ▲¥0.13 → ¥0.40 / ▲¥1.01 → ¥2.42 | 输入 +208%；输出 +140% |
+| OR 改价 | inkling-2-smallOpenRouter 挂牌价 | 输入 ¥1.01 / 输出 ¥3.37 | ▲¥1.01 → ¥1.28 / ▲¥3.37 → ¥10.10 | 输入 +27%；输出 +200% |
+| OR 改价 | Z.ai GLM-5.2OpenRouter 挂牌价 | 输入 ¥4.18 / 输出 ¥16.30 | ▼¥4.18 → ¥0.44 / ▲¥16.30 → ¥35.02 | 输入 -89%；输出 +115% |
+| OR 改价 | glm-5.3OpenRouter 挂牌价 | 输入 ¥3.03 / 输出 ¥13.47 | ▼¥3.03 → ¥0.52 / ▼¥13.47 → ¥10.47 | 输入 -83%；输出 -22% |
+| OR 改价 | hy4-flashOpenRouter 挂牌价 | 输入 ¥0.24 / 输出 ¥0.95 | ▲¥0.24 → ¥0.34 / ▲¥0.95 → ¥1.35 | 输入 +42%；输出 +42% |
+| OR 改价 | DeepSeek V4 ProOpenRouter 挂牌价 | 输入 ¥5.99 / 输出 ¥10.15 | ▲¥5.99 → ¥6.06 / ▲¥10.15 → ¥11.45 | 输入 +1%；输出 +13% |
+| OR 改价 | gemma-4-31b-itOpenRouter 挂牌价 | 输入 ¥0.42 / 输出 ¥0.71 | ▼¥0.42 → ¥0.37 / ▼¥0.71 → ¥0.63 | 输入 -12%；输出 -11% |
 
 ## 表 2：（一）OpenRouter 调用量周榜（本周前十大 AI 模型，按总 tokens）
 
 | 排名 | 模型 | 调用量（总 tokens） | 涨跌幅 | 输入价¥/MTok · 上行OR/下行官方 | 输出价¥/MTok · 上行OR/下行官方 | 缓存命中价¥/MTok · 上行OR/下行官方 | 上下文 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | DeepSeek V4.1 Flash 1214 | 124.54 万亿调用 15.72 亿次 | 3.24% | ¥0.10官方 — | ¥0.40官方 — | ¥0.00官方 — | 1.0M |
-| 2 | DeepSeek V4.1 Flash 1017 | 27.55 万亿调用 8.27 亿次 | -37.32% | ¥0.27官方 ¥1.00 | ¥2.02官方 ¥4.00 | ¥0.07官方 ¥0.02 | 1.0M |
-| 3 | Hy4.1 flash | 18.20 万亿调用 1.62 亿次 | — | ¥0.24官方 — | ¥0.95官方 — | ¥0.01官方 — | 1.0M |
-| 4 | DeepSeek V4.1 Flash | 9.95 万亿调用 3.83 亿次 | -13.91% | ¥0.34官方 ¥1.00 | ¥1.62官方 ¥4.00 | ¥0.12官方 ¥0.02 | 1.0M |
-| 5 | GPT-6 Luna | 7.54 万亿调用 8.31 亿次 | -7.94% | ¥0.67官方 — | ¥3.37官方 — | ¥0.07官方 — | 1.1M |
-| 6 | GLM 5.3 Flash | 6.59 万亿调用 2.75 亿次 | -21.77% | ¥0.51官方 ¥0.80 | ¥1.68官方 ¥2.80 | ¥0.10官方 ¥0.23 | 1.0M |
-| 7 | Muse Ember 1.1 | 6.32 万亿调用 1.15 亿次 | 37.02% | ¥0.47官方 — | ¥2.36官方 — | ¥0.01官方 — | 1.0M |
-| 8 | Kimi K3.1 Pro | 5.67 万亿调用 8182.2 万次 | 18.04% | ¥2.02官方 — | ¥53.88官方 — | ¥1.01官方 — | 1.0M |
-| 9 | Claude Opus 5.5 | 4.58 万亿调用 4658.3 万次 | -46.58% | ¥26.94官方 — | ¥134.70官方 — | ¥1.35官方 — | 1.0M |
-| 10 | Nemotron 3.5 Super VL | 3.41 万亿调用 4529.2 万次 | -15.17% | ¥1.01官方 — | ¥3.17官方 — | ¥0.13官方 — | 1.0M |
+| 1 | DeepSeek V4.1 Flash 1214 | 120.63 万亿调用 15.93 亿次 | -7.89% | ¥2.02官方 — | ¥8.08官方 — | ¥0.04官方 — | 1.0M |
+| 2 | DeepSeek V4.1 Flash 1017 | 26.88 万亿调用 8.00 亿次 | -31.94% | ¥0.27官方 ¥1.00 | ¥2.02官方 ¥4.00 | ¥0.07官方 ¥0.02 | 1.0M |
+| 3 | Hy4.1 flash | 21.57 万亿调用 1.91 亿次 | — | ¥0.24官方 — | ¥0.95官方 — | ¥0.01官方 — | 1.0M |
+| 4 | DeepSeek V4.1 Flash | 9.56 万亿调用 3.75 亿次 | -16.78% | ¥0.34官方 ¥1.00 | ¥1.62官方 ¥4.00 | ¥0.12官方 ¥0.02 | 1.0M |
+| 5 | GPT-6 Luna | 7.32 万亿调用 8.23 亿次 | -9.61% | ¥0.67官方 — | ¥3.37官方 — | ¥0.07官方 — | 1.1M |
+| 6 | GLM 5.3 Flash | 6.50 万亿调用 2.74 亿次 | -15.83% | ¥0.51官方 ¥0.80 | ¥1.68官方 ¥2.80 | ¥0.10官方 ¥0.23 | 1.0M |
+| 7 | Muse Ember 1.1 | 5.93 万亿调用 1.16 亿次 | 6.17% | ¥0.47官方 — | ¥2.36官方 — | ¥0.01官方 — | 1.0M |
+| 8 | Kimi K3.1 Pro | 5.82 万亿调用 8280.3 万次 | 23.58% | ¥2.02官方 — | ¥53.88官方 — | ¥1.01官方 — | 1.0M |
+| 9 | Claude Opus 5.5 | 4.21 万亿调用 4407.0 万次 | -47.57% | ¥26.94官方 — | ¥134.70官方 — | ¥1.35官方 — | 1.0M |
+| 10 | MiniMax M4 | 3.55 万亿调用 3650.2 万次 | 104.62% | ¥5.39官方 — | ¥20.88官方 — | ¥0.34官方 — | 1.0M |
 
 ## 表 3：（二）OpenRouter 调用量日榜（Today 前十大 AI 模型，按总 tokens）
 
 | 排名 | 模型 | 调用量（总 tokens） | 涨跌幅 | 输入价¥/MTok · 上行OR/下行官方 | 输出价¥/MTok · 上行OR/下行官方 | 缓存命中价¥/MTok · 上行OR/下行官方 | 上下文 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | DeepSeek V4.1 Flash 1214 | 18.47 万亿调用 2.48 亿次 | -8.00% | ¥0.10官方 — | ¥0.40官方 — | ¥0.00官方 — | 1.0M |
-| 2 | DeepSeek V4.1 Flash 1017 | 4.09 万亿调用 1.26 亿次 | 16.35% | ¥0.27官方 ¥1.00 | ¥2.02官方 ¥4.00 | ¥0.07官方 ¥0.02 | 1.0M |
-| 3 | Hy4.1 flash | 3.81 万亿调用 3348.1 万次 | -21.16% | ¥0.24官方 — | ¥0.95官方 — | ¥0.01官方 — | 1.0M |
-| 4 | DeepSeek V4.1 Flash | 1.32 万亿调用 5209.4 万次 | 17.70% | ¥0.34官方 ¥1.00 | ¥1.62官方 ¥4.00 | ¥0.12官方 ¥0.02 | 1.0M |
-| 5 | Kimi K3.1 Pro | 1.20 万亿调用 1633.2 万次 | 72.71% | ¥2.02官方 — | ¥53.88官方 — | ¥1.01官方 — | 1.0M |
-| 6 | GLM 5.3 Flash | 1.10 万亿调用 4122.7 万次 | 34.00% | ¥0.51官方 ¥0.80 | ¥1.68官方 ¥2.80 | ¥0.10官方 ¥0.23 | 1.0M |
-| 7 | GPT-6 Luna | 1.06 万亿调用 1.12 亿次 | 1.11% | ¥0.67官方 — | ¥3.37官方 — | ¥0.07官方 — | 1.1M |
-| 8 | MiniMax M4 | 0.81 万亿调用 969.8 万次 | 139.55% | ¥5.39官方 — | ¥20.88官方 — | ¥0.34官方 — | 1.0M |
-| 9 | Kimi K3.2 Flash | 0.70 万亿调用 905.0 万次 | 20.31% | ¥2.02官方 — | ¥8.08官方 — | ¥0.04官方 — | 1.0M |
-| 10 | Muse Ember 1.1 | 0.70 万亿调用 1609.3 万次 | -14.92% | ¥0.47官方 — | ¥2.36官方 — | ¥0.01官方 — | 1.0M |
+| 1 | DeepSeek V4.1 Flash 1214 | 18.40 万亿调用 2.50 亿次 | -0.42% | ¥2.02官方 — | ¥8.08官方 — | ¥0.04官方 — | 1.0M |
+| 2 | DeepSeek V4.1 Flash 1017 | 4.22 万亿调用 1.20 亿次 | 3.18% | ¥0.27官方 ¥1.00 | ¥2.02官方 ¥4.00 | ¥0.07官方 ¥0.02 | 1.0M |
+| 3 | Hy4.1 flash | 3.33 万亿调用 2940.7 万次 | -12.45% | ¥0.24官方 — | ¥0.95官方 — | ¥0.01官方 — | 1.0M |
+| 4 | DeepSeek V4.1 Flash | 1.36 万亿调用 5436.7 万次 | 2.91% | ¥0.34官方 ¥1.00 | ¥1.62官方 ¥4.00 | ¥0.12官方 ¥0.02 | 1.0M |
+| 5 | MiniMax M4 | 1.18 万亿调用 1155.2 万次 | 44.47% | ¥5.39官方 — | ¥20.88官方 — | ¥0.34官方 — | 1.0M |
+| 6 | GPT-6 Luna | 1.06 万亿调用 9820.3 万次 | 0.60% | ¥0.67官方 — | ¥3.37官方 — | ¥0.07官方 — | 1.1M |
+| 7 | GLM 5.3 Flash | 1.06 万亿调用 4371.7 万次 | -3.74% | ¥0.51官方 ¥0.80 | ¥1.68官方 ¥2.80 | ¥0.10官方 ¥0.23 | 1.0M |
+| 8 | Kimi K3.1 Pro | 0.69 万亿调用 843.7 万次 | -42.31% | ¥2.02官方 — | ¥53.88官方 — | ¥1.01官方 — | 1.0M |
+| 9 | Claude Opus 5.5 | 0.68 万亿调用 724.8 万次 | -1.55% | ¥26.94官方 — | ¥134.70官方 — | ¥1.35官方 — | 1.0M |
+| 10 | Muse Ember 1.1 | 0.58 万亿调用 1537.2 万次 | -17.07% | ¥0.47官方 — | ¥2.36官方 — | ¥0.01官方 — | 1.0M |
 
 ## 表 4：一、🌍 家族总览——各家旗舰与参数一表看全
 
@@ -215,16 +215,16 @@
 | 类别 | 事件 | 生效日 | 距今日 | 状态 | 复核机制 / 备注 |
 | --- | --- | --- | --- | --- | --- |
 | 新发布 | MiniMax M4 旗舰发布12-03 发布：2.74T 总参/660 亿激活 MoE、1M 上下文、原生多模态；国内 ¥5/¥20/缓存¥0.30 | 2026-12-03 | 已生效 | confirmed | 12-04 T+1 写回：第一财经/腾讯新闻/每经 12-03/04 多源确认发布与定价；已按 §0.1 补录四方（家族总览/s-sort/柱状图/差异表）。海外 $0.8/$3.1/$0.05；昇腾 950DT/真武 M890 适配。状态机闭环示例。 |
-| 促销到期 | 腾讯混元 Hy4 TokenHub 刊例价 5 折到期11-04 Hy4 正式版发布：即日起至 2026-12-31 按刊例价 5 折（¥3.00/¥9.00，缓存 ¥0.15）；到期后恢复 ¥6.00/¥18.00 | 2026-12-31 | 2 天 | pending | 11-04 新增前瞻项（腾讯混元官方发布页一手源 + 央广网 / 新京报 11-04）：折扣仅适用腾讯云 TokenHub，属 API 刊例价折扣；主表标准费率不叠加，明细见价格特惠表。T-7 提醒（2026-12-24 起）；T 日复核是否延续。 |
-| 促销到期 | 腾讯云 TokenHub 新人免费体验包活动期截止活动截至 2026-12-31（之后延续或调整以平台公告为准）；语言模型 / 多模态理解模型各享 100 万 Tokens，自领取起有效期 1 年 | 2026-12-31 | 2 天 | pending | T-7 再提醒（2026-12-24 起）；09-17 联网核实（腾讯云官方文档）：额度覆盖「所有语言模型与多模态理解模型」（含 Hy4 preview、DeepSeek-V4 系列、GLM 系列、Kimi、MiniMax 等），非仅限个别型号；⚠️ 口径差异留档：产品计费 PDF（doc 130052）旧版列 90 天且清单未含 Hy4 preview / MiniMax-M3，以最新官方文档「1 年」口径为准；12-31 是活动期截止（最晚领取日），已领额度按领取日+1 年失效，二者不可混同。 |
-| 促销到期 | Gemini 3.6 / 3.8 Flash 限时五折到期两款恢复 $1.50/$7.50（¥10.10/¥50.51）；3.8 Flash 09-02 发布沿用同促销价；3.7 Flash 已于 10-25 复核时从官方定价页下架 | 2026-12-31 | 2 天 | pending | T-7 再提醒（2026-12-24 起）；09-17 复核：Google 官方定价页确认 introductory pricing 至 2026-12-31，2027-01-01 起标准价生效；gemini-3.7-flash 已从定价页与模型列表移除、请求并入 gemini-3.8-flash 路由，故本行与价格特惠均由「三款」改为「两款」。 |
+| 促销到期 | 腾讯混元 Hy4 TokenHub 刊例价 5 折到期11-04 Hy4 正式版发布：即日起至 2026-12-31 按刊例价 5 折（¥3.00/¥9.00，缓存 ¥0.15）；到期后恢复 ¥6.00/¥18.00 | 2026-12-31 | 1 天 | pending | 11-04 新增前瞻项（腾讯混元官方发布页一手源 + 央广网 / 新京报 11-04）：折扣仅适用腾讯云 TokenHub，属 API 刊例价折扣；主表标准费率不叠加，明细见价格特惠表。T-7 提醒（2026-12-24 起）；T 日复核是否延续。 |
+| 促销到期 | 腾讯云 TokenHub 新人免费体验包活动期截止活动截至 2026-12-31（之后延续或调整以平台公告为准）；语言模型 / 多模态理解模型各享 100 万 Tokens，自领取起有效期 1 年 | 2026-12-31 | 1 天 | pending | T-7 再提醒（2026-12-24 起）；09-17 联网核实（腾讯云官方文档）：额度覆盖「所有语言模型与多模态理解模型」（含 Hy4 preview、DeepSeek-V4 系列、GLM 系列、Kimi、MiniMax 等），非仅限个别型号；⚠️ 口径差异留档：产品计费 PDF（doc 130052）旧版列 90 天且清单未含 Hy4 preview / MiniMax-M3，以最新官方文档「1 年」口径为准；12-31 是活动期截止（最晚领取日），已领额度按领取日+1 年失效，二者不可混同。 |
+| 促销到期 | Gemini 3.6 / 3.8 Flash 限时五折到期两款恢复 $1.50/$7.50（¥10.10/¥50.51）；3.8 Flash 09-02 发布沿用同促销价；3.7 Flash 已于 10-25 复核时从官方定价页下架 | 2026-12-31 | 1 天 | pending | T-7 再提醒（2026-12-24 起）；09-17 复核：Google 官方定价页确认 introductory pricing 至 2026-12-31，2027-01-01 起标准价生效；gemini-3.7-flash 已从定价页与模型列表移除、请求并入 gemini-3.8-flash 路由，故本行与价格特惠均由「三款」改为「两款」。 |
 | 促销到期 | 阿里 Qwen3.7-Max 错峰 2 折（Qoder Night Plan）22:00–08:00 错峰时段 Credits 0.1x（2 折，原 0.5x）；属 Qoder CN 订阅产品的 Credits 倍率折扣，非 API 按量单价折扣 | 待定 | 持续监控 | pending | 结束日待定 → 每周轮询官方活动页；09-17 联网核实（阿里云活动页）：错峰折扣自 2026-06-23 生效，结束时间官方标注「暂未公布，将提前通知」；覆盖 Pro Trial / Pro / Teams 订阅用户的 Qoder CN 全系（Desktop / JetBrains 插件 / CLI / QoderWork / Mobile / Wake / Cloud Agents），更新版本即自动生效、无需报名；⚠️ 本期修正：原表述「Token Plan 夜间 5 折」已失效——qwen3.8-max 于 09 月上线后，Token Plan 个人版夜间 5 折仅适用于 qwen3.8-max，qwen3.7-max 等旧模型按标准 Credits 系数计费，故删除。 |
 | 促销到期 | OpenAI GPT-5.6 Sol 促销 $4/$20 到期恢复 $5/$30（¥33.68/¥202.05）；输入 -20%/输出 -33% 为 3 个月促销 | 2026-11-30 | 已生效 | confirmed | 11-15 T-15 复核：官方 API 定价文档（developers.openai.com/api/docs/pricing）已改为「until November 30, 2026」，旧「at least through 11-21」措辞仅残留于营销页，按 §2.7 以厂商一手源为准；促销价 $4/$20 不变，T 日（11-30）实测是否翻回 $5/$30 |
 | 调价生效 | DeepSeek V4 全系峰谷调价生效高峰×2 / 空闲基准；V4 Pro 峰 ¥9.00/¥27.00（10-25 复核：该独立档位仍生效，切流说法已被官方文档推翻） | 2026-08-17 | 已生效 | confirmed | 6 源交叉确认（08-17 00:00）；状态机闭环示例行（T-7 提醒 → T 日复核 → T+1 写回）；后续 V4.1 Flash 已于 09-10 沿用同峰谷机制并下调价格。10-25 复核更正：原记「V4 Pro 自 09-14 起透明路由至 V4.1 Flash」不成立——官方退役公告 09-09 发布、09-10 推迟、09-11 撤回并明确「计费不变」；api-docs.deepseek.com（10-25 直取）仍单列 V4 Pro 空闲 ¥4.50/¥13.50、高峰 ¥9.00/¥27.00、缓存 ¥0.15，官方页仅下线旧名 deepseek-v4-flash（由 V4.1-Flash-1017 承接） |
 | 调价生效 | Gemini 4 Argon 引导价 $2/$10 到期introductory → $4/$20 | 2026-11-30 | 已生效 | confirmed | 10-14 新增前瞻项：Google 官方引导价至 2026-11-30（输入 $2 / 输出 $10、缓存读 $0.10），之后 $4/$20；OR 10-14 已上架（同价）；T-7 提醒（2026-11-23 起） |
 | 价格 | Gemini Omni 1.1 Flash 路由并入 1.2Google changelog：12-03 起 gemini-omni-1.1-flash 请求自动路由至 1.2 并按 1.2 价计费（视频输出 $17.50 → $12.00，-30%） | 2026-12-03 | 已生效 | confirmed | 12-04 T+1 写回：官方 changelog 生效日 12-03 已过，路由并入 1.2 确认；11-06 新增前瞻项（T-27）：官方 changelog 明文；1.1 文本价与 1.2 相同（$1.50/$9.00）仅视频输出价差，故不单列排序行，家族总览 Gemini 行已注明 |
 | 开源发布 | 美团 LongCat-2.5 开放权重11-02 官方发布：GitHub/HF 权重标注 coming soon，未给日期 | 待定 | 待定 | pending | 11-09 新增前瞻项：美团官方博客一手源（11-02）；LongCat-2.0 为 MIT，2.5 许可证待公布；发布后在家族行与 s-sort note 同步 |
-| 下线预告 | Kimi K2 系列全量下线官方定价页公告：10-31 起停止新用户开放，12 月底下线所有 K2 系列模型 | 2026-12-31 | 2 天 | pending | 11-09 新增前瞻项（platform.moonshot.cn 定价页一手源）；已注册用户不受影响；T-7 提醒（12-24 起）；届时按 §2.7 复核主表 K2 系列行处置（厂商停服 → 移除并差异表记行） |
+| 下线预告 | Kimi K2 系列全量下线官方定价页公告：10-31 起停止新用户开放，12 月底下线所有 K2 系列模型 | 2026-12-31 | 1 天 | pending | 11-09 新增前瞻项（platform.moonshot.cn 定价页一手源）；已注册用户不受影响；T-7 提醒（12-24 起）；届时按 §2.7 复核主表 K2 系列行处置（厂商停服 → 移除并差异表记行） |
 | 促销到期 | 百度 ERNIE 5.5 Flash Preview 峰谷活动价谷 ¥0.50/¥2.00 · 高峰 ¥1.00/¥4.00（原价 ¥2/¥8） | 截止未公布 | 待定 | pending | 11-11 新增前瞻项（千帆计费页一手源）：活动价无截止日，每周轮询官方计费页；到期后按 A-3a 翻回标准价并写差异表「价格回归」行（与 LongCat-2.5 限时折扣同构监视） |
 
 ## 表 10：八、📈 排序总览——从最便宜到最贵全排好队
@@ -374,21 +374,21 @@
 
 | # | 家族/厂商 | HF 代表模型 | 下载量 | 周增量 | 点赞 | 衍生 | License | GitHub 主仓 | Star | 周增量 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | DeepSeek | deepseek-ai/DeepSeek-V3.2 | 13,126,426 | -98,170 | 1,567 | 69 | mit | deepseek-ai/DeepSeek-V3 | 105,091 | +11 |
-| 2 | Qwen 通义千问 | Qwen/Qwen3-14B | 10,646,319 | -107,601 | 612 | 100+ | apache-2.0 | QwenLM/Qwen3 | 27,841 | +1 |
-| 3 | IBM Granite | ibm-granite/granite-embedding-small-english-r2 | 9,529,631 | -29,661 | 116 | 23 | apache-2.0 | ibm-granite/granite-code-models | 1,245 | +0 |
-| 4 | Microsoft Phi | microsoft/Florence-2-base | 9,081,453 | -42,781 | 453 | 33 | mit | microsoft/PhiCookBook | 3,917 | +0 |
-| 5 | MiniMax | MiniMaxAI/MiniMax-H3 | 7,037,897 | +174,634 | 7,845 | 100+ | other | MiniMax-AI/MiniMax-M1 | 3,183 | +0 |
-| 6 | Llama | meta-llama/Llama-3.1-8B-Instruct | 3,274,160 | -12,661 | 8,579 | 100+ | llama3.1 | meta-llama/llama | 59,718 | -4 |
-| 7 | GLM 智谱 | zai-org/GLM-5.3-Flash | 2,215,258 | -99,297 | 3,357 | 100+ | mit | zai-org/GLM-4.5 | 4,431 | -1 |
-| 8 | Mistral | mistralai/Voxtral-Mini-4B-Realtime-2602 | 1,569,442 | +31,454 | 1,061 | 85 | apache-2.0 | mistralai/mistral-inference | 10,827 | -1 |
-| 9 | Kimi 月之暗面 | moonshotai/Kimi-K3 | 307,011 | -3,485 | 11,914 | 100+ | other | MoonshotAI/Kimi-K3 | 9,219 | +1 |
-| 10 | InclusionAI | inclusionAI/invoker-render-1.0 | 166,308 | -106 | 29 | 0 | other | inclusionAI/Ling | 277 | +0 |
-| 11 | ByteDance Seed | ByteDance-Seed/Seed-OSS-36B-Instruct | 81,779 | +1,724 | 505 | 66 | apache-2.0 | — | — | 首日快照 |
-| 12 | MiMo 小米 | XiaomiMiMo/MiMo-V2.6-Flash-MOPD | 55,418 | +317 | 93 | 36 | mit | XiaomiMiMo/MiMo-Code | 13,809 | +6 |
-| 13 | LongCat 美团 | meituan-longcat/LongCat-Flash-Chat | 14,513 | -235 | 533 | 7 | mit | — | — | 首日快照 |
-| 14 | Agnes Sapiens | Agnes-AI/Agnes-Video-H3-MoE | 3,656 | -98 | 16 | 0 | other | — | — | 首日快照 |
-| 15 | Nex AGI | nex-agi/Nex-N3-266B-Base | 1,699 | +25 | 28 | 0 | apache-2.0 | — | — | 首日快照 |
+| 1 | DeepSeek | deepseek-ai/DeepSeek-V3.2 | 12,949,899 | -176,527 | 1,568 | 69 | mit | deepseek-ai/DeepSeek-V3 | 105,090 | -1 |
+| 2 | Qwen 通义千问 | Qwen/Qwen3-14B | 10,495,915 | -150,404 | 613 | 100+ | apache-2.0 | QwenLM/Qwen3 | 27,846 | +5 |
+| 3 | IBM Granite | ibm-granite/granite-embedding-small-english-r2 | 9,428,858 | -100,773 | 117 | 23 | apache-2.0 | ibm-granite/granite-code-models | 1,245 | +0 |
+| 4 | Microsoft Phi | microsoft/Florence-2-base | 8,996,192 | -85,261 | 453 | 33 | mit | microsoft/PhiCookBook | 3,917 | +0 |
+| 5 | MiniMax | MiniMaxAI/MiniMax-H3 | 7,148,614 | +110,717 | 7,885 | 100+ | other | MiniMax-AI/MiniMax-M1 | 3,183 | +0 |
+| 6 | Llama | meta-llama/Llama-3.1-8B-Instruct | 3,265,744 | -8,416 | 8,585 | 100+ | llama3.1 | meta-llama/llama | 59,706 | -12 |
+| 7 | GLM 智谱 | zai-org/GLM-5.3-Flash | 2,122,332 | -92,926 | 3,360 | 100+ | mit | zai-org/GLM-4.5 | 4,431 | +0 |
+| 8 | Mistral | mistralai/Voxtral-Mini-4B-Realtime-2602 | 1,594,345 | +24,903 | 1,063 | 88 | apache-2.0 | mistralai/mistral-inference | 10,828 | +1 |
+| 9 | Kimi 月之暗面 | moonshotai/Kimi-K3 | 306,369 | -642 | 11,914 | 100+ | other | MoonshotAI/Kimi-K3 | 9,224 | +5 |
+| 10 | InclusionAI | inclusionAI/invoker-render-1.0 | 167,370 | +1,062 | 29 | 0 | other | inclusionAI/Ling | 277 | +0 |
+| 11 | ByteDance Seed | ByteDance-Seed/Seed-OSS-36B-Instruct | 82,674 | +895 | 505 | 66 | apache-2.0 | — | — | 首日快照 |
+| 12 | MiMo 小米 | XiaomiMiMo/MiMo-V2.6-Flash-MOPD | 56,286 | +868 | 93 | 36 | mit | XiaomiMiMo/MiMo-Code | 13,811 | +2 |
+| 13 | LongCat 美团 | meituan-longcat/LongCat-Flash-Chat | 14,753 | +240 | 533 | 7 | mit | — | — | 首日快照 |
+| 14 | Agnes Sapiens | Agnes-AI/Agnes-Video-H3-MoE | 3,657 | +1 | 16 | 0 | other | — | — | 首日快照 |
+| 15 | Nex AGI | nex-agi/Nex-N3-266B-Base | 1,735 | +36 | 28 | 0 | apache-2.0 | — | — | 首日快照 |
 
 ## 表 13：十四、🌐 开源生态——下载量与 Star 数说话HF 镜像 + GitHub
 
